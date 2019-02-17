@@ -34,7 +34,7 @@ public class People {
 }
 ```
 
-### 2. Compilando e Ecutando o Programa
+### 2. Compilando e Executando o Programa
 
 #### Compilando
 
