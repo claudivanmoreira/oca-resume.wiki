@@ -1,4 +1,4 @@
-# 1. Regras
+### 1. Regras
 
 Aqui estão as regras que você precisa saber:
 * Devem começar com uma letra, cifrão ($) ou underline (_).
@@ -7,7 +7,7 @@ Aqui estão as regras que você precisa saber:
 * Não pode usar palavras reservadas do Java como identificador (Ex: break, switch, ...)
 * São case sensitive. Ex: name e NAME são identificadores diferentes
 
-### Identificadores Válidos
+#### Identificadores Válidos
 
 ```sh
 int _a;
@@ -17,7 +17,7 @@ int _$;
 int this_is_a_very_detailed_name_for_an_identifier;
 ```
 
-### Identificadores Inválidos
+#### Identificadores Inválidos
 
 ```sh
 int :b;
@@ -27,7 +27,7 @@ int .f;
 int 7g;
 ```
 
-# 2. Palaravas-Chave
+### 2. Palaravas-Chave
 
 | | | | | | |
 | :------: | :------: | :------: | :------: | :------: | :------: |
@@ -41,7 +41,7 @@ int 7g;
 | throws | transient | try | void | volatile | while |
 | asset | enum |  |  |  |  |
 
-# 3. Convenções de Código
+### 3. Convenções de Código
 
 #### Classes e Interfaces
   * Primeira letra deve ser maiúscula e se diversas palavras estirem ligadas para formar o nome, a primeira letra das palavras interiores deve estar em maiúsculo (formato chamado CamelCase)
