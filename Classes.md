@@ -44,7 +44,7 @@ Mostre-me que versao da JVM está sendo utilizada e gere a versão bytecode dos 
 javac -version People.java Car.jar 
 ```
 
-#### Executadno
+#### Executando
 
 Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.class e lhe envie dois argumentos String. A saída será [X, 2]
 
