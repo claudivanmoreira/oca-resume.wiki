@@ -169,3 +169,34 @@ Caem em duas categorias:
 > Dica: quando você ver uma questão de lógica complexa, certifique-se de olhar primeiramente os modificadores de acesso.
 > Assim, se detectar que há uma classe A, tentando acessar uma classe _default_ B em outro pacote, vai saber que o código
 > não vai compilar e não precisa compreender a lógica do código. 
+
+### 7. Classes _Final_
+
+* Marcar uma classe como _final_ serve de garantia absoluta de que nenhum dos métodos daquela classe vai ser sobrescrito
+* São classes que não podem ser extendidas (extends). Ex:_java.lang.String_
+* Pode ser instanciada
+
+```sh
+public final MyClass {...}
+```
+
+### 8. Classes _abstract_
+
+* Uma classe abstrata nunca pode ser instanciada
+* Seu único propósito é ser extendida
+* Classes abstratas pode conter variáveis, métodos abstratos e não abstratos
+* Os métodos não abstratos, devem ter um corpo definido (nem que vazios), ou seja, terminam com {}
+* Os métodos abstratos devem terminar com ;
+* Se um único método em uma classe for _abstract_, a classe inteira deve ser declarada como _abstract_
+* Não se pode marcar uma classe com os modificadores _final_ e _abstract_ (Eles tem significados opostos)
+
+```sh
+public abstract class Car {   
+    private double price;
+    private String model;
+    private String year;   
+    public abstract void impressNeighbors();
+    public abstract void goOpHill(); //Método abstrato termina com ;
+    public void goFast() {} //Método não abstrato termina com {}   
+}
+```
