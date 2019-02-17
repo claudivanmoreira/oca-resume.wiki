@@ -159,7 +159,7 @@ Caem em duas categorias:
 * Os níveis de acesso para classes são:
   * default ou package: Indica que a classe é visível apenas as outras classes no pacote em que estiver declarada.
   * public: Indica que a classe é visível para todas as classes em todos os pacotes
-  * protected/private: Não se aplicam a classes
+  * protected/private: Não se aplicam a classe do arquivo fonte. Se aplicam __apenas a classes internas__. 
 * Os modificadores _strictfp_, _final_ e _abstract_, são adicionais a quaisquer outros modificadores que já estejam na classe
 * É possível que uma classe possua os modificadores _public_ e _final_ 
 * É possível que uma classe possua os modificadores _public_, _final_ e _strictfp_
