@@ -167,4 +167,5 @@ Caem em duas categorias:
 * Não é possível combinar os modificadores _final_ e _abstract_ em uma declaração de classe
 
 > Dica: quando você ver uma questão de lógica complexa, certifique-se de olhar primeiramente os modificadores de acesso.
-> Assim, se detectar que há uma classe A, tentando acessar uma classe _default_ B em outro pacote, vai saber que o código > não vai compilar e não precisa compreender a lógica do código. 
+> Assim, se detectar que há uma classe A, tentando acessar uma classe _default_ B em outro pacote, vai saber que o código
+> não vai compilar e não precisa compreender a lógica do código. 
