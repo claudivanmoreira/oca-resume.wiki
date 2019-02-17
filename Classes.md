@@ -10,18 +10,28 @@
 * Um arquivo __pode ter mais de uma classe não-publica__
 * Arquivos sem classes _public_ __podem ter um nome que não coincida__ com qualquer uma das classes no arquivo.
 
-`
+Arquivo People.java
+```sh
 package certification;
-
 import java.util.ArrayList;
-
 /** 
 Comentario de mais de 1 linha
 */
 public class People {
-//Comentario de linha
+   //Comentario de 1 linha
 
-ArrayList <String> telefones = new ArrayList<String>();
-    
+   //Variavel
+   private ArrayList <String> phones = new ArrayList<String>();
+
+   //Metodo da instancia
+   public void printPhones() {
+      System.out.println(phones);
+   }
+   
+   //Metodo que executa o programa
+   public static void main(String[] args) { 
+       People p = new People();
+       p.printPhones();
+   }
 }
-`
+```
