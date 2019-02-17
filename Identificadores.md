@@ -43,7 +43,7 @@ int 7g;
 
 # Convenções de Código
 
-#### Classes
+#### Classes e Interfaces
   * Primeira letra deve ser maiúscula e se diversas palavras estirem ligadas para formar o nome, a primeira letra das palavras interiores deve estar em maiúsculo (formato chamado CamelCase)
   * Normalmente devem ser substantivos
 
@@ -52,4 +52,46 @@ Exemlos:
 Dog
 Account
 PrintWriter
+```
+
+  * Para interfaces, os nomes normalmente devem ser adjetivos
+
+Exemlos:
+```sh
+Runnable
+Serializable
+```
+
+#### Métodos
+
+* A primeira letra deve estar em minúscula e então as regras normais do CamelCase devem ser usadas.
+* Normalmente, nomes de métodos devem ser pares verbo-substantivo
+
+Exemplos:
+```sh
+getBalance
+doCalculation
+setCustomerName
+```
+
+#### Variáveis
+
+* Como os métodos, o formato CamelCase deve ser usado
+
+Exemplos:
+```sh
+buttonWidth
+accountBalance
+myString
+```
+
+#### Constantes
+
+* São criadas marcando-se as variáveis como _static_ e _final_.
+* Devem ser nomeadas usando-se letras maiúsculas com caractere sublinhado como separador.
+
+Exemplos:
+```sh
+MIN_HEIGTH
+MAX_INTEGER
 ```
