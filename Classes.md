@@ -124,8 +124,8 @@ public class TestStatic {
 Depois das importações estáticas:
 
 ```sh
-import static java.lang.System.out; //Importa o objeto out da classe System
-import static java.lang.Integer.*; //Importa todos os membros estáticos da classe (variaveis e metodos)
+import static java.lang.System.out; //Import do objeto out da classe System
+import static java.lang.Integer.*; //Import de todos os membros estáticos da classe (variaveis e metodos)
 public class TestStatic {
     public static void main(String[] args) {
         System.out.println(MAX_VALUE);
