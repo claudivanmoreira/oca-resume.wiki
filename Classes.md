@@ -184,8 +184,9 @@ public final MyClass {...}
 
 * Uma classe abstrata nunca pode ser instanciada
 * Seu único propósito é ser extendida
-* Classes abstratas pode conter variáveis, métodos abstratos e não abstratos
-* Os métodos não abstratos, devem ter um corpo definido (nem que vazios), ou seja, terminam com {}
+* Classes abstratas pode conter variáveis, métodos abstratos e não abstratos.
+  * _Métodos não abstratos_ em uma classe abstrata fornecem implementações comuns a todas subclasses e os _métodos abstratos_ flexibiliza que comportamentos sejam determinados pelas subclasses.
+* Os métodos não abstratos, devem ter uma implementação, um corpo definido (nem que vazios), ou seja, terminam com {}
 * Os métodos abstratos devem terminar com ;
 * Se um único método em uma classe for _abstract_, a classe inteira deve ser declarada como _abstract_
 * Não se pode marcar uma classe com os modificadores _final_ e _abstract_ (Eles tem significados opostos)
