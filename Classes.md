@@ -1,4 +1,3 @@
-# Classes
 ### Regras de declaração de arquivo-fonte
 
 * Só pode haver __uma classe publica por arquivo__ de código-fonte
@@ -39,12 +38,16 @@ public class People {
 
 #### Compilando
 
+Mostre-me que versao da JVM está sendo utilizada e gere a versão bytecode dos arquivos People.java e Car.java.
+
 ```sh
-javac -version People.java Car.jar //Mostre-me que versao da JVM está sendo utilizada e gere a versão bytecode dos arquivos People.java e Car.java
+javac -version People.java Car.jar 
 ```
 
 #### Executadno
 
+Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.class e lhe envie dois argumentos String. A saída será [X, 2]
+
 ```sh
-java People X 2 //Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.class e lhe envie dois argumentos String. A saída será [X, 2].
+java People X 2
 ```
