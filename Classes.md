@@ -1,4 +1,4 @@
-### Regras de declaração de arquivo-fonte
+### 1. Regras de declaração de arquivo-fonte
 
 * Só pode haver __uma classe publica por arquivo__ de código-fonte
 * Comentários podem aparecer no início ou no fim de qualquer linha do arquivo de código-fonte;
@@ -34,7 +34,7 @@ public class People {
 }
 ```
 
-### Compilando e Ecutando o Programa
+### 2. Compilando e Ecutando o Programa
 
 #### Compilando
 
@@ -52,7 +52,7 @@ Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.cla
 java People X 2
 ```
 
-### O método _main()_
+### 3. O método _main()_
 
 * Para o compilador e a JVM, a única versão de _main()_ com superpoderes é a que possui a seguinte assinatura:
 
