@@ -106,3 +106,37 @@ public class MyClass {
 
 
 ### 5. Instruções _Import Estáticas_
+
+* Feature adicionada no Java 5
+* Podem ser usadas quando você quiser "economizar digitação" ao usar membros estáticos  de classe
+
+Exemplo antes das importações estáticas:
+
+```sh
+public class TestStatic {
+    public static void main(String[] args) {
+        System.out.println(Integer.MAX_VALUE);
+        System.out.println(Integer.toHexString(42));
+    }
+}
+```
+
+Depois das importações estáticas:
+
+```sh
+import static java.lang.System.out; //Importa o objeto out da classe System
+import static java.lang.Integer.*; //Importa todos os membros estáticos da classe (variaveis e metodos)
+public class TestStatic {
+    public static void main(String[] args) {
+        System.out.println(MAX_VALUE);
+        System.out.println(toHexString(42));
+    }
+}
+```
+
+Ambas as classes acima produzem a mesma saída: 2147483647 e 2a
+
+#### Regras:
+* Você deve dizer _import static_; __não pode dizer _static import___
+* __Cuidado com membros estáticos com membros ambíguos__. Fazer import estático dos membros de _Integer_ e _Long_, e referenciar no código a constante MAX_VALUE, __causa erro de compilação__. O Java não vai saber a qual MAX_VALUE você está referenciando.
+* Você pode fazer uma importação _static_ em referencias a objetos, em uma constante (lembrar que são static e final) e métodos _static_
