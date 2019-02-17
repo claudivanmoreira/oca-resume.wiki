@@ -140,3 +140,11 @@ Ambas as classes acima produzem a mesma saída: 2147483647 e 2a
 * Você deve dizer _import static_; __não pode dizer _static import___
 * __Cuidado com membros estáticos com membros ambíguos__. Fazer import estático dos membros de _Integer_ e _Long_, e referenciar no código a constante MAX_VALUE, __causa erro de compilação__. O Java não vai saber a qual MAX_VALUE você está referenciando.
 * Você pode fazer uma importação _static_ em referencias a objetos, em uma constante (lembrar que são static e final) e métodos _static_
+
+> Como destacado é possível fazer imports de membros/classes usando o caractere coringa (*).
+> __Porém você n"ao pode criar buscas mais amplas. Você NÃO PODE usar um _import_ para buscar na API Java inteira:
+
+Exemplo:
+```sh
+import java.*; // É válido, mas isso não vai buscar dentro dos pacotes
+```
