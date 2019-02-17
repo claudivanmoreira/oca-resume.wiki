@@ -1,4 +1,4 @@
-# Identificadores
+# 1. Regras
 
 Aqui estão as regras que você precisa saber:
 * Devem começar com uma letra, cifrão ($) ou underline (_).
@@ -27,7 +27,7 @@ int .f;
 int 7g;
 ```
 
-# Palaravas-Chave
+# 2. Palaravas-Chave
 
 | | | | | | |
 | :------: | :------: | :------: | :------: | :------: | :------: |
@@ -41,7 +41,7 @@ int 7g;
 | throws | transient | try | void | volatile | while |
 | asset | enum |  |  |  |  |
 
-# Convenções de Código
+# 3. Convenções de Código
 
 #### Classes e Interfaces
   * Primeira letra deve ser maiúscula e se diversas palavras estirem ligadas para formar o nome, a primeira letra das palavras interiores deve estar em maiúsculo (formato chamado CamelCase)
