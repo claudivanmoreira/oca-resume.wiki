@@ -74,3 +74,35 @@ static public void main(String bang_a_gond[])
 
 > Para o exame OCA, a única outra coisa que __é importante saber 
 > é que _main()_ pode ser sobrecarregado (overloaded)__
+
+### 4. Instruções _Import_
+
+* Tudo que a instrução Java _import_ faz é economizar um pouco de digitação. E só.
+
+```sh
+...
+import java.util.ArrayList;
+
+public class MyClass {
+    public static void main(String[] args) {
+        ArrayList<String> a = new ArrayList<String>(); 
+    }
+}
+```
+
+* A instrução _import_ oferece ainda outra capacidade de economia em digitação. Você pode adicionar o caractere coringa (*) a sua instrução _import_ que significa: "Se você encontrar uma referência duvidosa a uma classe, pode procurar por essa classe no pacote inteiro." 
+
+```sh
+...
+import java.util.*;
+
+public class MyClass {
+    public static void main(String[] args) {
+        ArrayList<String> a = new ArrayList<String>(); 
+        TreeSet<String> b = new TreeSet<String>(); 
+    }
+}
+```
+
+
+### 5. Instruções _Import Estáticas_
