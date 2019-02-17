@@ -1,2 +1,2 @@
 * Capítulo I
-* * [Identificadores e Palavras-Chave](http://google.com)
+ * [Identificadores e Palavras-Chave](http://google.com)
