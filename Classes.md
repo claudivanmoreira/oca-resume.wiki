@@ -51,3 +51,25 @@ Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.cla
 ```sh
 java People X 2
 ```
+
+### O método _main()_
+
+* Para o compilador e a JVM, a única versão de _main()_ com superpoderes é a que possui a seguinte assinatura:
+
+```sh
+public static void main(String[] args)
+```
+
+* __A ordem__ dos modificadores pode ser alterada
+* O nome do _array String_ __não tem de ser _args___
+* Desde o Java 5 ele __pode ser declarado__ com a sintaxe var-args (...)
+* As declarações seguintes são todas válidas para o main() "especial":
+
+```sh
+static public void main(String[] args)
+public static void main(String... x)
+static public void main(String bang_a_gond[])
+```
+
+
+* Para o exame OCA, a única outra coisa que é importante
