@@ -152,7 +152,7 @@ import java.*; // É válido, mas isso não vai buscar dentro dos pacotes
 ### 6. Modificadores de Acesso
 
 Caem em duas categorias:
-1. Modicadores de Acesso: _default (package), _public_, _protected_ e _private_
+1. Modicadores de Acesso: _default (package)_, _public_, _protected_ e _private_
 2. Modificadores que não são de acesso (_strictfp_, _final_ e _abstract_ )
 
 * No Java, toda classe/método/variável possui um modificador de acesso mesmo que não seja declarado explicitamente
@@ -160,3 +160,11 @@ Caem em duas categorias:
   * default ou package: Indica que a classe é visível apenas as outras classes no pacote em que estiver declarada.
   * public: Indica que a classe é visível para todas as classes em todos os pacotes
   * protected/private: Não se aplicam a classes
+* Os modificadores _strictfp_, _final_ e _abstract_, são adicionais a quaisquer outros modificadores que já estejam na classe
+* É possível que uma classe possua os modificadores _public_ e _final_ 
+* É possível que uma classe possua os modificadores _public_, _final_ e _strictfp_
+  * _strictfp_ pode ser usado para modificar uma classe, método ou variável. Marcar uma classe com _strictfp_ significa que qualquer código de metodo na classe estará em conformidade com as regras do [padrão IEE 754](https://www.normastecnicas.com/ieee/ieee-754/) para ponto flutuante. Força que valores ponto flutuante se comportem da mesma forma independente da plataforma
+* Não é possível combinar os modificadores _final_ e _abstract_ em uma declaração de classe
+
+> Dica: quando você ver uma questão de lógica complexa, certifique-se de olhar primeiramente os modificadores de acesso.
+> Assim, se detectar que há uma classe A, tentando acessar uma classe _default_ B em outro pacote, vai saber que o código > não vai compilar e não precisa compreender a lógica do código. 
