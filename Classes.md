@@ -30,8 +30,21 @@ public class People {
    
    //Metodo que executa o programa
    public static void main(String[] args) { 
-       People p = new People();
-       p.printPhones();
+       System.out.println(args);
    }
 }
+```
+
+### Compilando e Ecutando o Programa
+
+#### Compilando
+
+```sh
+javac -version People.java Car.jar //Mostre-me que versao da JVM está sendo utilizada e gere a versão bytecode dos arquivos People.java e Car.java
+```
+
+#### Executadno
+
+```sh
+java People X 2 //Mostre-me que versao da JVM estã sendo utilizada e execute o arquivo People.class e lhe envie dois argumentos String. A saída será [X, 2].
 ```
