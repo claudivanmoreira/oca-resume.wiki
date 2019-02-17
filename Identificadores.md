@@ -1,4 +1,3 @@
-# Identificadores
 
 Aqui estão as regras que você precisa saber:
 * Devem começar com uma letra, cifrão ($) ou underline (_).
