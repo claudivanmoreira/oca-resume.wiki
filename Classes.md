@@ -34,6 +34,14 @@ public class People {
 }
 ```
 
+Importante:
+
+* Um arquivo java fonte PODE conter apenas uma classe pública
+* Um arquivo java fonte PODE conter apenas uma interface pública
+* Um arquivo java fonte PODE conter múltiplas classes e interfaces com modificador default/package
+* Um arquivo java fonte NAO PODE conter ao mesmo tempo uma classe e uma interface pública
+* Um arquivo java fonte com múltiplas classes/interfaces quando compilado, para cada classe/interface _default/package_, é gerado um arquivo _.class_ individual
+
 ### 2. Compilando e Executando o Programa
 
 #### Compilando
