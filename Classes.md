@@ -219,7 +219,7 @@ Pontos para lembrar:
 * Java é case sensitive. _class_ e _Class_ não são a mesma coisa
 * O estado da classe é definido usando atributos ou variáveis de instância
 * Nao é obrigatório definir todos os atributos da classe antes de definir seus métodos
-* O comportamento é definido usando métodos, que pode incluir parâmetros de métodos
+* O comportamento é definido usando métodos, que podem incluir parâmetros de métodos
 * Uma definicão de classe pode também incluir comentários e construtores
 
 ```sh
