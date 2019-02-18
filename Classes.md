@@ -221,6 +221,7 @@ Pontos para lembrar:
 * Nao é obrigatório definir todos os atributos da classe antes de definir seus métodos
 * O comportamento é definido usando métodos, que podem incluir parâmetros de métodos
 * Uma definicão de classe pode também incluir comentários e construtores
+* Uma classe é o design a partir do qual um objeto pode ser criado
 
 ```sh
 public final class Runner extends Person implements Athlete {}
