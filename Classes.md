@@ -201,3 +201,26 @@ public abstract class Car {
     public void goFast() {} //Método não abstrato termina com {}   
 }
 ```
+
+### 9. Reforçando sobre classes
+
+A declaração de uma classe é composta das seguintes partes:
+
+* Modificadores de Acesso
+* Modificadores de não acesso
+* Nome da classe
+* Nome da classe base, se a classe está extendendo outra classe
+* Todas as interfaces implementadas, se a classe está implementando qualquer interfaces
+* Corpo da classe (atributos, metodos, construtores) incluídos dentro de um par de chaves {}
+
+Pontos para lembrar:
+
+* A declaração de classe inicia com a palavra-chave class.
+* Java é case sensitive. _class_ e _Class_ não são a mesma coisa
+* O estado da classe é definido usando atributos ou variáveis de instância
+* Nao é obrigatório definir todos os atributos da classe antes de definir seus métodos
+* O comportamento é definido usando métodos, que pode incluir parâmetros de métodos
+* Uma definicão de classe pode também incluir comentários e construtores
+
+
+![Class Components](https://raw.githubusercontent.com/claudivanmoreira/oca-resume/master/images/declaration_components.png)
