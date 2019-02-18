@@ -222,5 +222,8 @@ Pontos para lembrar:
 * O comportamento é definido usando métodos, que pode incluir parâmetros de métodos
 * Uma definicão de classe pode também incluir comentários e construtores
 
+```sh
+public final class Runner extends Person implements Athlete {}
+```
 
 ![Class Components](https://raw.githubusercontent.com/claudivanmoreira/oca-resume/master/images/declaration_components.png)
