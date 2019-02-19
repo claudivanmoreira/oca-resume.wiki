@@ -72,3 +72,37 @@ private void bounce(); //métodos de interface são sempre públicos
 protected void bounce(); //(mesmo que o anterior)
 ```
 
+### Declaração de Constantes em Interfaces
+
+* Declarar uma constante em uma interface, garante que todas as classes que a implementarem, terão acesso a mesma constante
+* Constantes em interfaces são implicitante _public_, _static_ e _final_. Ou seja, esses modificadores são opcionais.
+* Toda variavel definida em uma interface, deve ser, e implicitamente já é, uma constante _public_
+
+```sh
+interface Foo {
+    int BAR = 42; //equivale a public static final int BAR = 42;
+    void go();
+}
+class Zap implements Foo {
+   public void go() {
+       BAR = 27;
+   }
+}
+```
+
+Como não é possível modificar o valor de uma constante, o código acima não compila.
+
+
+#### Regras que são seguidas obrigatoriamente por constantes em interfaces
+* A única regra, é que são, implicitamente _public static final_, mas esses modificadores não são obrigatório
+
+As seguintes declarações são identicas:
+
+public int x = 1; // Parece não-static e não-final, mas não é!
+int x = 1; // Parece ter modificador default, não-final, não-static, mas não é! é _public static final_
+static int x = 1; // Não exibe _final_ ou _public_ mas é os dois
+final int x = 1; // Não exibe _static_ ou _public_ mas é os dois
+public static int x = 1; // Não exibe _final_ mas é
+public final int x = 1; // Não exibe _static_ mas é
+static final int x = 1 // Não exibe _public_ mas é
+public static final int x = 1; //O que eu tenho implicitamente
