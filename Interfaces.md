@@ -100,7 +100,7 @@ As seguintes declarações são identicas:
 
 ```sh
 public int x = 1; //Parece não-static e não-final, mas não é!
-int x = 1; //Parece ter modificador default, não-final, não-static, mas não é! é _public static final_
+int x = 1; //Parece ter modificador default, não-final, não-static, mas não é! Ela é public, static e final
 static int x = 1; //Não exibe _final_ ou _public_ mas é os dois
 final int x = 1; //Não exibe _static_ ou _public_ mas é os dois
 public static int x = 1; //Não exibe _final_ mas é
