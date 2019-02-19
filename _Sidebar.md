@@ -1,7 +1,7 @@
 * Capítulo I - Declarações e Controle de Acesso
   * [Identificadores e Palavras-Chave](Identificadores)
   * [Definir Classes](Classes)
-  * [Usar Inferfaces](http://google.com)
+  * [Usar Inferfaces](Interfaces)
   * [Declarar Membros de Classe](http://google.com)
   * [Declarar e Usar Enums](http://google.com)
   * [Definir Classes](http://google.com)
